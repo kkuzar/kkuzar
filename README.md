@@ -12,6 +12,7 @@ Senior software engineer based in Helsinki, Finland.
 
 ## Projects
 
+- [floc-cli](https://github.com/kkuzar/floc-cli): Rust CLI that counts lines of code, comments, and blank lines across 400 languages and file formats
 - [Shrews](https://github.com/kkuzar/Shrews): small, exact answers about code for AI agents and people
 - [RustyJolt](https://github.com/kkuzar/RustyJolt): pure Rust port of Jolt Physics
 - [OrbManiac](https://github.com/kkuzar/OrbManiac): GPU/FPGA-accelerated SGP4 for ground station pass prediction
