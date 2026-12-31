@@ -25,4 +25,4 @@ Senior software engineer based in Helsinki, Finland.
 - 🌍 I speak Kazakh, English and Chinese
 - 🔍 Off work: music, photography, gaming, electronic crafting
 
-![Contribution animation](https://raw.githubusercontent.com/kkuzar/kkuzar/output/animation.svg)
+![Satellite scanning my contributions](https://raw.githubusercontent.com/kkuzar/kkuzar/output/animation.svg?v=satellite)
